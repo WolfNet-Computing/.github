@@ -6,3 +6,4 @@ We are currently looking for designers, programmers and more to volunteer and to
 
 ## AI contributions.
 As people are very skeptical of AI generated code or designs we will refrain from using AI generated materials in our products, however AI is used to generate the commit messages that inform the changelogs for each git commit and may also be used to create documentation for the product.
+TL;DR: I use AI to make my notes and documentation more YOU readable, so YOU can better understand it. It's not to make things faster for me, it's to make my output more human-friendly.
